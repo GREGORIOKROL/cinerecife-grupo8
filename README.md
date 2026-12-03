@@ -10,7 +10,7 @@ Projeto da disciplina Laboratório de Programação 2026.2 — Profª Rafaella M
 | Gregório Luis Brito Krol | 255672 | GREGORIOKROL | `buscar_filme()`, `listar_filmes()`, `cadastrar_filme()` |
 | Joao Vitor Viana | 255037 | jvvianaa | `remover_filme()`, `filmes_por_genero()`, `cancelar_venda()` |
 | Gabriel Melo Gaioso | 256281 | gabrielchristo1 | `validar_idade()`, `calcular_preco()`, `vender_ingresso()` |
-| Arthur Veras de Lemos | 257536 |  | `ler_inteiro()`, `ler_texto()`, `ler_opcao()`, `vender_bomboniere()`, `gerar_relatorio()` |
+| Arthur Veras de Lemos | 257536 | ARTHURVLEMOS | `ler_inteiro()`, `ler_texto()`, `ler_opcao()`, `vender_bomboniere()`, `gerar_relatorio()` |
 
 - Líder: Abner Souza de Barros
 - Variante: 6–7.
